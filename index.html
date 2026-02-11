@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOLETO - Book Your Favorite Shows</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <h1>BOLETO</h1>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartBtn"><i class="fas fa-shopping-cart"></i> <span id="cartCount">0</span></button>
+      <button class="login-btn">Login / Register</button>
+    </div>
+    <div class="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <h2>Book Your Favorite Shows with <span class="brand-highlight">BOLETO</span></h2>
+      <p>Experience the thrill of live entertainment. Music, Comedy, Theatre, and more.</p>
+      <a href="#events" class="cta-button">Explore Events</a>
+    </div>
+  </header>
+
+  <!-- Search & Filter Section -->
+  <section class="search-section">
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search for events, artists, or venues...">
+      <button id="searchBtn"><i class="fas fa-search"></i></button>
+    </div>
+    <div class="categories" id="categories">
+      <button class="category-pill active" data-category="all">All</button>
+      <button class="category-pill" data-category="Music">Music</button>
+      <button class="category-pill" data-category="Comedy">Comedy</button>
+      <button class="category-pill" data-category="DJ">DJ Nights</button>
+      <button class="category-pill" data-category="Theatre">Theatre</button>
+      <button class="category-pill" data-category="Festival">Festivals</button>
+    </div>
+  </section>
+
+  <!-- Events Section -->
+  <section class="events-section" id="events">
+    <h2 class="section-title">Upcoming Events</h2>
+    <div class="events-grid" id="eventsGrid">
+      <!-- Events will be rendered here dynamically -->
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="about-content">
+      <h2 class="section-title">Why BOLETO?</h2>
+      <p>BOLETO is your trusted partner for seamless entertainment booking. We bring the world's best shows to your
+        fingertips with a secure, fast, and easy-to-use platform.</p>
+      <div class="features">
+        <div class="feature-card">
+          <i class="fas fa-shield-alt"></i>
+          <h3>Secure Booking</h3>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-bolt"></i>
+          <h3>Instant Access</h3>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-headset"></i>
+          <h3>24/7 Support</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <h2>BOLETO</h2>
+      </div>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <p class="copyright">&copy; 2026 BOLETO. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <span class="close-cart" id="closeCart">&times;</span>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items will go here -->
+        <p class="empty-cart-msg">Your cart is empty.</p>
+      </div>
+      <div class="cart-footer">
+        <div class="total-price">Total: ₹<span id="cartTotal">0</span></div>
+        <button class="checkout-btn" id="checkoutBtn">Book Tickets</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>My Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Hello World</h1>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
